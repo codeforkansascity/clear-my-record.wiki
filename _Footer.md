@@ -1,1 +1,1 @@
-Clear My Record UMKC/Code for KC
+Wiki - Clear My Record UMKC/Code for KC
