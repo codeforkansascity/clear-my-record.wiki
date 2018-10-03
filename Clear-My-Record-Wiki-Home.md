@@ -1,6 +1,6 @@
 Welcome to the clear-my-record wiki!
 
-Index
+## Index
 
 [Glossary](https://github.com/codeforkansascity/clear-my-record/wiki/Glossary)
 
