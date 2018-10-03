@@ -1,5 +1,5 @@
 ## Customer A customer is person making use of the service being offered as a source of information. 
-First Header | Second Header
+Term | Definition
 ------------ | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
+**Customer | A customer is a person making use of the service to inform and for self-help.
+**Client | A client is a person provided legal advice by an attorney.
