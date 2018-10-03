@@ -13,5 +13,7 @@ Below is an alternative formatting of the Glossary using a table. A decision sho
 
 Term | Definition
 ------------ | -------------
+**Client** | A client is a person provided legal advice by an attorney. 
 **Customer** | A customer is a person making use of the service to inform and for self-help. How would this definition wrap if it were to occupy more than one line?
-**Client** | A client is a person provided legal advice by an attorney.
+**Legal Advice** | 
+**Legal Services** |
