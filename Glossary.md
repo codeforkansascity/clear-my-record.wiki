@@ -6,5 +6,5 @@
 
 Term | Definition
 ------------ | -------------
-**Customer** | A customer is a person making use of the service to inform and for self-help.
+**Customer** | A customer is a person making use of the service to inform and for self-help. How would this definition wrap if it were to occupy more than one line?
 **Client** | A client is a person provided legal advice by an attorney.
