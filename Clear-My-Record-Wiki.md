@@ -12,4 +12,4 @@ Use the index appearing at the right of the page to access the several sections 
 
 
 
-**[Back to Home](https://codeforkc.org/clear-my-record/)
+[**Back to Home**](https://codeforkc.org/clear-my-record/)
