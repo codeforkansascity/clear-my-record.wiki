@@ -10,3 +10,6 @@ Use the index appearing at the right of the page to access the several sections 
 
 * [Glossary](https://github.com/codeforkansascity/clear-my-record/wiki/Glossary)
 
+
+
+**[Back to Home](codeforkc.org/clear-my-record)
