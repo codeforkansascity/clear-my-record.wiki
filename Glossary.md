@@ -1,3 +1,6 @@
+## Additional glossary terms may be found at [uscourts.gov](http://www.uscourts.gov/glossary)
+
+
 Term | Definition
 ------------ | -------------
 **Client** | A client is a person provided legal advice by an attorney. 
