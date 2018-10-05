@@ -11,10 +11,13 @@ Term | Definition
 **Legal Advice** | 
 **Legal Services** |
 **Motion** | A request by a party to for the judge to make a decision about some part of a case.
+**Ordinance** | A law enacted by a municipality that applies to the geographic area of the municipality.
 **Petition** | A document filed to begin a case and identifying the petitioner, defendants, essential facts, the law that allows the case to proceed, and the relief requested from the court.
 **Plaintiff** | The person filing a petition and seeking relief under the applicable rules of civil procedure. 
 **Pro Se** | An individual may participate in civil legal proceedings without the assistance of an attorney. A court may consider whether the individual has the mental capacity to understand the proceeding and participate meaningfully in the process. Missouri's expungement process is designed to allow individuals to apply _pro se_.  _Pro se_ is a Latin term meaning essentially "for one's self." 
 **Sentence** | The punishment ordered for a defendant convicted of a crime.1
+**Statute** | A law passed by a legislature.1
+**Venue** | Venue is the location where a case may be heard.
 
 _Sources_
 1. uscourts.gov/glossary
