@@ -10,7 +10,7 @@ Term | Definition
 
 
 
-Below is an alternative formatting of the Glossary. A decision should be make as to which format is preferred. 
+_Below is an alternative formatting of the Glossary. A decision should be make as to which format is preferred._
 
 
 
