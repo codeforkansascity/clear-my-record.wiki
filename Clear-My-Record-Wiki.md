@@ -8,3 +8,5 @@ Use the index appearing at the right of the page to access the several sections 
 
 * The folder with all the photos are [here](https://photos.app.goo.gl/mm6jNHxuUBzcRqqd9)
 
+* [Glossary](https://github.com/codeforkansascity/clear-my-record/wiki/Glossary)
+
