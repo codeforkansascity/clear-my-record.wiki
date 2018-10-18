@@ -29,10 +29,10 @@ Description of Charge |
 
 Field | Description/Note
 -------- | --------------
-Cort Case # |
+Court Case # |
 Date of Charge |
-Offence Type | Felony
-Offence Class | A
+Offense Type | Felony
+Offense Class | A
 State Statute Number & Description |
 Completion Date | 
 
