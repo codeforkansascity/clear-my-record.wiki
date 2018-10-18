@@ -15,13 +15,13 @@ Driver License # |
 
 ## Needed for MO state form CR360 Petition for Expungement - 610.140
 
-Needed for all cases where client was charged.
+Needed for all cases where the client was charged.
 
 Field | Description/Note
 -------- | --------------
 Case # |
 Court Name |
-Aproximate Date of Charge |
+Approximate Date of Charge |
 County/Municipality of Charge |
 Description of Charge |
 
