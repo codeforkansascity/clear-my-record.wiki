@@ -1,3 +1,10 @@
+## UX Terms
+Term | Definition
+------------ | -------------
+**Conviction** | Court judgment that someone is guilty of an offense as a result of a trial or plea of guilty. 
+**Offense** | Specific crime as defined in Missouri. 
+
+
 ## Additional glossary terms may be found at [uscourts.gov](http://www.uscourts.gov/glossary)
 
 
